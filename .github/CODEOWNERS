@@ -1,0 +1,4 @@
+# Require owner review before changing business identity or legal terms
+# Replace @OWNER_GITHUB_USERNAME with the business owner's GitHub handle.
+/src/data/site.ts @OWNER_GITHUB_USERNAME
+/src/data/legal/** @OWNER_GITHUB_USERNAME
